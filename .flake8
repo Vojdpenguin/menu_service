@@ -1,0 +1,9 @@
+[flake8]
+max-line-length = 88
+exclude =
+    migrations,
+    __pycache__,
+    docker-compose*.yml,
+    env,
+    venv,
+    node_modules
